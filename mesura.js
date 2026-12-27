@@ -1,6 +1,6 @@
 /* Mesura sense galetes. Buit = no s'envia res. Per activar-la: el codi de GoatCounter d'aquesta web.
    Compta pàgines, entrades des de fora, passatemps jugats, descàrregues i clics a Amazon (clic, no venda). Mai el que s'escriu. */
-const CODI='';
+const CODI='sopesdelletres';
 (()=>{
 const q=new URLSearchParams(location.search),utm=['utm_source','utm_medium','utm_campaign'].filter(k=>q.get(k));
 if(utm.length)for(const a of document.querySelectorAll('a[href]')){const u=new URL(a.href,location);if(u.origin===location.origin&&!a.getAttribute('href').startsWith('#')){for(const k of utm)u.searchParams.set(k,q.get(k));a.href=u}}
