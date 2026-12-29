@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/reis/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/carnestoltes/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/nadal/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/primavera/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/sant-jordi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/cuina-catalana/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/comarques/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/el-temps/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/el-temps/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/ocells/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/coses-d-abans/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/paraules-boniques/</loc><lastmod>2026-12-27</lastmod></url>
@@ -19,10 +20,11 @@
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/imprimir/quadern/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/gener/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/febrer/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/marc/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/marc/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/abril/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/imprimir/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/del-temps/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/imprimir/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/refranys-catalans/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/blog/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/blog/com-fer-una-sopa-de-lletres/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/blog/trucs-sopes-de-lletres/</loc><lastmod>2026-12-27</lastmod></url>
@@ -43,5 +45,5 @@
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/privacitat/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/animals/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://alexcantos16.github.io/sopes-de-lletres/jocs/oficis-d-abans/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/sopas-de-letras-en-catalan/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://alexcantos16.github.io/sopes-de-lletres/sopas-de-letras-en-catalan/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
